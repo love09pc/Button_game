@@ -1,0 +1,84 @@
+#container {
+    width:600px;
+    margin:10px auto;
+  }
+  fieldset {
+    margin-bottom: 20px;
+    width: 700px;
+    height: 400px;
+    margin: 0px auto;
+    position: relative; /* 버튼 위치 기준이 되도록 설정! */
+    overflow: hidden; /* 버튼이 넘쳐나도 안 보여지게 */
+  }
+  
+  fieldset {
+    position: relative;
+}
+  ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  ul li {
+    margin:10px;
+  }
+  
+  /* label 텍스트 스타일 */
+  li label {
+    width:120px;
+    line-height: 36px;
+    float:left;
+    font-weight:bold;
+  }
+  
+  /* 텍스트 필드 스타일 */
+  input[type="text"], input[type="password"], input[type="email"] {
+    width:300px;
+    height:30px;
+  }
+  
+  /* 버튼 스타일 */
+  #buttons {
+    width:10px;
+    text-align: center;
+  }
+  #buttons input {
+    width:100px;
+    height:30px;
+    font-size:20px;
+  }
+  #buttons input:hover {
+    background-color:skyblue;
+    color:#fff;
+    border-color:black;
+  }
+  
+  #btn1 {
+    background-color: pink;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 2px 2px 5px gray;
+    cursor: pointer;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+  
+  #btn1:hover {
+    background-color: hotpink;
+    transform: scale(1.1);
+  }
+  
+
+  select {
+    width:100px;
+    height:30px;
+  }
+
+  #txtres {
+    font-size: 30px;
+  }
+  
